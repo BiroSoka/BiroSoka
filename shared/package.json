@@ -6,13 +6,13 @@
   "main": "src/index.ts",
   "types": "src/index.ts",
   "dependencies": {
-    "planck": "^1.5.0"
+    "planck": "^1.5.1"
   },
   "license": "MIT",
   "scripts": {
     "test": "tsx scripts/rules-check.ts && tsx scripts/royale-check.ts && tsx scripts/progress-check.ts && tsx scripts/replay-check.ts"
   },
   "devDependencies": {
-    "tsx": "^4.19.0"
+    "tsx": "^4.23.16"
   }
 }
